@@ -3,4 +3,4 @@ Documentación.
 
 [1. Introducción](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2MatUCC/wiki/1.-Introducción)
 
-[text](url)
+[Descripción General](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2MatUCC/wiki/2.-Descripción General)
