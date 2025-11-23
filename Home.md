@@ -1,7 +1,5 @@
 ## **Sistema De Gestión De Talleres Y Seminarios**
 
-# Sistema de Gestión de Talleres y Seminarios
-
 ---
 
 ## Descripción del Proyecto
